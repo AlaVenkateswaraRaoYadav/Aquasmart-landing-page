@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaSmart</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+  <h2 class="logo">💧 AquaSmart</h2>
+
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <nav id="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">How It Works</a>
+    <a href="#">Pricing</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <button class="btn">Get Yours</button>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>The Smart Water Bottle That Cares About You</h1>
+      <p>Track hydration, get smart reminders, and stay healthy all day.</p>
+      <button class="btn">Get Started</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="bottle.png" alt="Bottle">
+    </div>
+  </section>
+  <section class="trust">
+  <div class="container trust-row">
+    <p>Trusted by 10,000+ users</p>
+    <p>⭐ 4.8/5 Rating</p>
+    <p>🚀 Fast Delivery</p>
+  </div>
+</section>
+
+  <!-- FEATURES -->
+  <section class="features">
+<section class="features">
+  <h2>Powerful Features</h2>
+
+  <div class="feature-box">
+
+    <div class="card">
+      <i class="fas fa-tint icon"></i>
+      <h3>Track Intake</h3>
+      <p>Monitor your daily hydration in real-time.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-bell icon"></i>
+      <h3>Smart Reminders</h3>
+      <p>Get alerts to drink water regularly.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-thermometer-half icon"></i>
+      <h3>Temperature Display</h3>
+      <p>Check water temperature instantly.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <h2>How It Works</h2>
+
+    <div class="steps">
+      <div class="step">1. Fill Bottle</div>
+      <div class="step">2. Connect App</div>
+      <div class="step">3. Track Progress</div>
+    </div>
+  </section>
+  <section class="testimonials">
+  <h2>Loved by Users</h2>
+
+  <div class="testimonial-box">
+
+    <div class="testimonial">
+      <p>"This bottle changed my daily routine. I drink more water now."</p>
+      <h4>- Venky</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>"Reminders are super helpful. Clean design too!"</p>
+      <h4>- Sowjanya</h4>
+    </div>
+
+    <div class="testimonial">
+  <p>"This bottle changed my routine."</p>
+  <div class="user">
+    <div class="avatar"></div>
+    <span>Rahul</span>
+  </div>
+</div>
+
+  </div>
+</section>
+<section class="pricing">
+  <h2>Pricing Plans</h2>
+
+  <div class="pricing-box">
+
+    <div class="price-card">
+      <h3>Basic</h3>
+      <p class="price">₹999</p>
+      <p>Basic tracking features</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="price-card highlight">
+      <h3>Pro</h3>
+      <p class="price">₹1999</p>
+      <p>Smart reminders + App sync</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="price-card">
+      <h3>Premium</h3>
+      <p class="price">₹2999</p>
+      <p>All features + Analytics</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+<section class="cta">
+  <h2>Stay Hydrated. Stay Smart.</h2>
+  <p>Upgrade your hydration game with AquaSmart.</p>
+  <button class="btn">Get Yours Now</button>
+</section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© AquaSmart. All rights reserved.</p>
+  </footer>
+  <script>
+  const elements = document.querySelectorAll('.card, .step, .testimonial');
+
+  window.addEventListener('scroll', () => {
+    elements.forEach(el => {
+      const position = el.getBoundingClientRect().top;
+      const screenHeight = window.innerHeight;
+
+      if (position < screenHeight - 50) {
+        el.classList.add('show');
+      }
+    });
+  });
+</script>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const nav = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
